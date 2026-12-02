@@ -10,12 +10,12 @@ var WP=[
 
 var REPOS=[
   {n:"super",       h:"https://github.com/KannemanM/super",    d:"SuperScanner — Escáner de códigos de barras y comparador de precios de supermercados argentinos (Mas Online, Carrefour, Vea). Frontend estático + serverless.", l:"JavaScript", c:"#F7DF1E", st:0, up:"Actualizado hace poco"},
-  {n:"family-board",h:"https://github.com/KannemanM/family-board",d:"Family Board - Tablero de actividades familiares", l:"TypeScript", c:"#D19CAW", st:0, up:"Actualizado hace poco"},
-  {n:"control-de-horarios",h:"https://github.com/KannemanM/control-de-horarios",d:"Control de horarios - resgistro de horarios de operarios", l:"TypeScript", c:"#D19CAW", st:0, up:"Actualizado hace poco"},
+  {n:"family-board",h:"https://github.com/KannemanM/family-board",d:"Family Board - Tablero de actividades familiares", l:"TypeScript", c:"#3178C6", st:0, up:"Actualizado hace poco"},
+  {n:"control-de-horarios",h:"https://github.com/KannemanM/control-de-horarios",d:"Control de horarios - resgistro de horarios de operarios", l:"TypeScript", c:"#3178C6", st:0, up:"Actualizado hace poco"},
   {n:"link-in-bio",h:"https://github.com/KannemanM/link-in-bio", d:"Página de enlaces personal con panel de administración, avatar editable, seguimiento de clics y despliegue con Docker Compose.", l:"JavaScript", c:"#F7DF1E", st:0, up:"Actualizado hace poco"},
   {n:"gecom-stock-plugin",h:"https://github.com/KannemanM/gecom-stock-plugin", d:"Plugin de WordPress para mostrar stock en tiempo real de GECOM en WooCommerce (consulta API, caché, shortcode, AJAX).", l:"PHP", c:"#777BB4", st:0, up:"Actualizado hace poco"},
   {n:"super-scanner",h:"https://github.com/KannemanM/super-scanner", d:"Plugin de WordPress para escanear códigos de barras y comparar precios en supermercados argentinos.", l:"PHP", c:"#777BB4", st:0, up:"Actualizado hace poco"},
-  {n:"alias",h:"https://github.com/KannemanM/alias", d:"panel de alias", l:"TypeScript", c:"#D19CAW", st:0, up:"Actualizado hace poco"},
+  {n:"alias",h:"https://github.com/KannemanM/alias", d:"panel de alias", l:"TypeScript", c:"#3178C6", st:0, up:"Actualizado hace poco"},
   {n:"descargador-iconos-svg",h:"https://github.com/KannemanM/descargador-iconos-svg", d:"Descargador de íconos SVG", l:"HTML/CSS", c:"#2965F1", st:0, up:"Actualizado hace poco"},
   {n:"youtube-shorts-embed-generator",h:"https://github.com/KannemanM/youtube-shorts-embed-generator", d:"Generador embed de YouTube Shorts", l:"HTML/JavaScript", c:"#F7DF1E", st:0, up:"Actualizado hace poco"}
 ];
@@ -23,9 +23,9 @@ var REPOS=[
 var GH="https://github.com/KannemanM?tab=repositories";
 
 var EXP=[
+  {c:"Freelance",r:"Soporte Técnico y Consultoría Web",d:"2020 — Presente",live:true},
   {c:"Futura — Agencia Web",r:"Desarrollador Web y Gestor de Tiendas Online",d:"Abr 2023 — Actualidad",live:true},
-  {c:"Mar del Plata Digital",r:"Desarrollador Web WordPress",d:"Oct 2022 — 2026",live:false},
-  {c:"Freelance",r:"Soporte Técnico y Consultoría Web",d:"2020 — Presente",live:true}
+  {c:"Mar del Plata Digital",r:"Desarrollador Web WordPress",d:"Oct 2022 — 2026",live:false}
 ];
 
 var TECH=["WordPress","WooCommerce","Docker","PHP","JavaScript","Linux","Nginx","AWS","MySQL","Git"];
