@@ -2,17 +2,22 @@
    Cada objeto "ejemplo:true" muestra una etiqueta "ejemplo". Borrá esa propiedad cuando cargues el proyecto real. */
 
 var WP=[
-  {n:"Tienda online WooCommerce",u:"tu-tienda.com",h:"",t:"E-commerce",s:"WooCommerce · Elementor",img:"",ejemplo:true},
-  {n:"Sitio institucional",u:"tu-empresa.com",h:"",t:"Institucional",s:"WordPress · Yoast SEO",img:"",ejemplo:true},
-  {n:"Catálogo de productos",u:"tu-catalogo.com",h:"",t:"Catálogo",s:"WordPress · Gutenberg",img:"",ejemplo:true},
-  {n:"Red de sitios",u:"tu-red.com",h:"",t:"Multisitio",s:"WordPress Multisite · LEMP",img:"",ejemplo:true}
+  {n:"Tienda online WooCommerce",u:"",h:"",t:"E-commerce",s:"WooCommerce · WordPress",img:"",ejemplo:false},
+  {n:"Sitio institucional",u:"",h:"",t:"Institucional",s:"WordPress · Yoast SEO",img:"",ejemplo:false},
+  {n:"Catálogo de productos",u:"",h:"",t:"Catálogo",s:"WordPress · Gutenberg",img:"",ejemplo:false},
+  {n:"Red de sitios",u:"",h:"",t:"Multisitio",s:"WordPress Multisite · LEMP",img:"",ejemplo:false}
 ];
 
 var REPOS=[
-  {n:"docker-wordpress-stack",h:"",d:"Stack WordPress + Nginx + MariaDB con Docker Compose.",l:"Dockerfile",c:"#384d54",st:0,up:"Actualizado hace poco",ejemplo:true},
-  {n:"wp-hardening-toolkit",h:"",d:"Scripts de hardening y auditoría de integridad para WordPress.",l:"Shell",c:"#89e051",st:0,up:"Actualizado hace poco",ejemplo:true},
-  {n:"vps-backup-scripts",h:"",d:"Backups automatizados para VPS con rotación y verificación.",l:"Shell",c:"#89e051",st:0,up:"Actualizado hace poco",ejemplo:true},
-  {n:"wp-plugin-starter",h:"",d:"Base para plugins de WordPress a medida.",l:"PHP",c:"#4F5D95",st:0,up:"Actualizado hace poco",ejemplo:true}
+  {n:"super",       h:"https://github.com/KannemanM/super",    d:"SuperScanner — Standalone (Vercel) escáner de códigos de barras y comparador de precios de supermercados argentinos (Mas Online, Carrefour, Vea). Frontend estático + serverless.", l:"JavaScript", c:"#F7DF1E", st:0, up:"Actualizado hace poco"},
+  {n:"family-board",h:"https://github.com/KannemanM/family-board",d:"Family Board", l:"TypeScript", c:"#D19CAW", st:0, up:"Actualizado hace poco"},
+  {n:"control-de-horarios",h:"https://github.com/KannemanM/control-de-horarios",d:"Control de horarios (TypeScript)", l:"TypeScript", c:"#D19CAW", st:0, up:"Actualizado hace poco"},
+  {n:"link-in-bio",h:"https://github.com/KannemanM/link-in-bio", d:"Página de enlaces personal con panel de administración, avatar editable, seguimiento de clics y despliegue con Docker Compose.", l:"JavaScript", c:"#F7DF1E", st:0, up:"Actualizado hace poco"},
+  {n:"gecom-stock-plugin",h:"https://github.com/KannemanM/gecom-stock-plugin", d:"Plugin de WordPress para mostrar stock en tiempo real de GECOM en WooCommerce (consulta API, caché, shortcode, AJAX).", l:"PHP", c:"#777BB4", st:0, up:"Actualizado hace poco"},
+  {n:"super-scanner",h:"https://github.com/KannemanM/super-scanner", d:"Plugin de WordPress para escanear códigos de barras y comparar precios en supermercados argentinos.", l:"PHP", c:"#777BB4", st:0, up:"Actualizado hace poco"},
+  {n:"alias",h:"https://github.com/KannemanM/alias", d:"Alias (TypeScript)", l:"TypeScript", c:"#D19CAW", st:0, up:"Actualizado hace poco"},
+  {n:"descargador-iconos-svg",h:"https://github.com/KannemanM/descargador-iconos-svg", d:"Descargador de íconos SVG", l:"HTML/CSS", c:"#2965F1", st:0, up:"Actualizado hace poco"},
+  {n:"youtube-shorts-embed-generator",h:"https://github.com/KannemanM/youtube-shorts-embed-generator", d:"Generador embed de YouTube Shorts", l:"HTML/JavaScript", c:"#F7DF1E", st:0, up:"Actualizado hace poco"}
 ];
 
 var GH="https://github.com/KannemanM?tab=repositories";
