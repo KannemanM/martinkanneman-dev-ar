@@ -24,7 +24,7 @@ var GH="https://github.com/KannemanM?tab=repositories";
 
 var EXP=[
   {c:"Futura — Agencia Web",r:"Desarrollador Web y Gestor de Tiendas Online",d:"Abr 2023 — Actualidad",live:true},
-  {c:"Mar del Plata Digital",r:"Desarrollador Web WordPress",d:"Oct 2022 — 2026",live:true},
+  {c:"Mar del Plata Digital",r:"Desarrollador Web WordPress",d:"Oct 2022 — 2026",live:false},
   {c:"Freelance",r:"Soporte Técnico y Consultoría Web",d:"2020 — Presente",live:true}
 ];
 
